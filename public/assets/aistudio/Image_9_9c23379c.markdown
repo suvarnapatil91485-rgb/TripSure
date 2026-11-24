@@ -1,0 +1,172 @@
+---
+name: Civic Readiness
+colors:
+  surface: '#f8f9ff'
+  surface-dim: '#cbdbf5'
+  surface-bright: '#f8f9ff'
+  surface-container-lowest: '#ffffff'
+  surface-container-low: '#eff4ff'
+  surface-container: '#e5eeff'
+  surface-container-high: '#dce9ff'
+  surface-container-highest: '#d3e4fe'
+  on-surface: '#0b1c30'
+  on-surface-variant: '#434655'
+  inverse-surface: '#213145'
+  inverse-on-surface: '#eaf1ff'
+  outline: '#747686'
+  outline-variant: '#c4c5d7'
+  surface-tint: '#2151da'
+  primary: '#0037b0'
+  on-primary: '#ffffff'
+  primary-container: '#1d4ed8'
+  on-primary-container: '#cad3ff'
+  inverse-primary: '#b7c4ff'
+  secondary: '#006c4a'
+  on-secondary: '#ffffff'
+  secondary-container: '#82f5c1'
+  on-secondary-container: '#00714e'
+  tertiary: '#6b3700'
+  on-tertiary: '#ffffff'
+  tertiary-container: '#8d4b00'
+  on-tertiary-container: '#ffcba3'
+  error: '#ba1a1a'
+  on-error: '#ffffff'
+  error-container: '#ffdad6'
+  on-error-container: '#93000a'
+  primary-fixed: '#dce1ff'
+  primary-fixed-dim: '#b7c4ff'
+  on-primary-fixed: '#001551'
+  on-primary-fixed-variant: '#0039b5'
+  secondary-fixed: '#85f8c4'
+  secondary-fixed-dim: '#68dba9'
+  on-secondary-fixed: '#002114'
+  on-secondary-fixed-variant: '#005137'
+  tertiary-fixed: '#ffdcc3'
+  tertiary-fixed-dim: '#ffb77d'
+  on-tertiary-fixed: '#2f1500'
+  on-tertiary-fixed-variant: '#6e3900'
+  background: '#f8f9ff'
+  on-background: '#0b1c30'
+  surface-variant: '#d3e4fe'
+typography:
+  display-lg:
+    fontFamily: Plus Jakarta Sans
+    fontSize: 40px
+    fontWeight: '700'
+    lineHeight: 48px
+    letterSpacing: -0.02em
+  display-lg-mobile:
+    fontFamily: Plus Jakarta Sans
+    fontSize: 30px
+    fontWeight: '700'
+    lineHeight: 36px
+    letterSpacing: -0.02em
+  headline-lg:
+    fontFamily: Plus Jakarta Sans
+    fontSize: 28px
+    fontWeight: '600'
+    lineHeight: 34px
+    letterSpacing: -0.015em
+  headline-lg-mobile:
+    fontFamily: Plus Jakarta Sans
+    fontSize: 24px
+    fontWeight: '600'
+    lineHeight: 30px
+    letterSpacing: -0.01em
+  headline-sm:
+    fontFamily: Plus Jakarta Sans
+    fontSize: 20px
+    fontWeight: '600'
+    lineHeight: 26px
+    letterSpacing: -0.01em
+  title-md:
+    fontFamily: Inter
+    fontSize: 16px
+    fontWeight: '600'
+    lineHeight: 22px
+  body-lg:
+    fontFamily: Inter
+    fontSize: 16px
+    fontWeight: '400'
+    lineHeight: 24px
+  body-md:
+    fontFamily: Inter
+    fontSize: 14px
+    fontWeight: '400'
+    lineHeight: 20px
+  body-sm:
+    fontFamily: Inter
+    fontSize: 12px
+    fontWeight: '400'
+    lineHeight: 16px
+  label-md:
+    fontFamily: Inter
+    fontSize: 13px
+    fontWeight: '600'
+    lineHeight: 18px
+    letterSpacing: 0.01em
+  label-sm:
+    fontFamily: Inter
+    fontSize: 11px
+    fontWeight: '600'
+    lineHeight: 14px
+    letterSpacing: 0.03em
+  mono-metric:
+    fontFamily: Inter
+    fontSize: 15px
+    fontWeight: '500'
+    lineHeight: 20px
+    letterSpacing: '0'
+rounded:
+  sm: 0.25rem
+  DEFAULT: 0.5rem
+  md: 0.75rem
+  lg: 1rem
+  xl: 1.5rem
+  full: 9999px
+spacing:
+  gutter: 1rem
+  gutter-md: 1.5rem
+  gutter-lg: 2rem
+  margin: 1rem
+  margin-md: 2rem
+  margin-lg: 3rem
+  space-xs: 0.25rem
+  space-sm: 0.5rem
+  space-md: 1rem
+  space-lg: 1.5rem
+  space-xl: 2.25rem
+---
+
+## Brand & Style
+
+This design system establishes an authoritative, reliable, and accessible interface tailored for civic verification, errand routing, and pre-departure status tracking. The visual tone bridges institutional dependability with modern operational clarityâ€”delivering certainty before travel or critical administrative action occurs.
+
+### Design Direction: Modern Institutional Utility
+The aesthetic balances precision data layout with human-centered reassurance. It avoids decorative excess in favor of:
+- **Structural Legibility:** Definite container geometry, immediate status recognition, and clear informational hierarchy.
+- **Calm Authority:** Balanced whitespaces, cool slate anchors, and deliberate contrast ratios exceeding WCAG AAA for core state tokens.
+- **Predictable Ergonomics:** Large hit targets, predictable tab-stops, explicit verification badges, and instant visual validation for mobile operators in transit.
+
+## Colors
+
+The color palette is built around semantic certainty. Functional states take precedence over brand decoration to allow swift scanning of task-completion readiness.
+
+### Core Architecture
+- **Primary (`#1D4ED8`):** Deep civic blue used for essential calls to action, active navigation paths, verified timestamps, and primary structural accents.
+- **Surface Canvas (`#F8FAFC` to `#F1F5F9`):** Layered neutral grounds that insulate high-contrast cards (`#FFFFFF`) and structured overlays without harsh glare.
+- **Borders & Dividers (`#E2E8F0`):** Precise bounding lines that delineate task cards, tabular panels, and contextual zones.
+
+### Readiness Status System
+Each status tier pairs an assertive foreground stroke with a light, non-distracting background fill:
+- **Ready / Operational:** Deep Emerald (`#059669`) with Canvas Tint (`#ECFDF5`). Indicates full verification, open doors, functional counters, or completed prerequisites.
+- **Partially Verified / Cautionary:** Rich Amber (`#D97706`) with Canvas Tint (`#FFFBEB`). Flags conditional operating hours, ongoing crowds, or prerequisite requirements.
+- **Unavailable / Blocked:** Crimson (`#DC2626`) with Canvas Tint (`#FEF2F2`). Highlights system outages, closures, missing documentation, or transit blocks.
+- **Unverified / Unknown:** Slate (`#64748B`) with Canvas Tint (`#F1F5F9`). Signifies unconfirmed crowdsourced notes or pending municipal syncs.
+
+## Typography
+
+The type scale combines the confident, geometric presence of Plus Jakarta Sans for displays and headers with the systematic legibility of Inter for body text, lists, and dense transactional states.
+
+### Numerical and Metric Integrity
+All dynamic valuep %İXÚ\È™\šYšXØ][Ûˆ[Y\İ[\ËØZ][Y\ËÜ[š[™Èİ\œË[™›ÙÜ™\ÜÈ\˜Ù[YÙ\(	F×W7BV×Æ÷’F'VÆ"çVÖW&Ç2†FçVÖ’FòÖ–çF–âÆ–væÖVçB7&÷727F6¶VBÆ—7B—FV×2æB6†V6¶Æ—7G2à ¢222†–W&&6‡’wV–FVÆ–æW0¢Ò¢¤†VFÆ–æW3¢¢¢W6RÇW2¦¶'F6ç2Fò7G'V7GW&R7FW2ÂF6²ö&¦V7F—fW2ÂæBf6–Æ—G’–FVçF–f–W'2à¢Ò¢¤Æ&VÇ2b&FvW3¢¢¢¶VWÆ&VÂ7G–ÆW26ö×7BÂWW&66VBöæÇ’v†VâFVæ÷F–æröff–6–ÂÆVvÂ7FGW2÷"&VwVÆF÷'’6FVv÷&–W2ÂæBvV–v‡FVBBcf÷"&–BvÆæ6RfÇVRà¢Ò¢¥&VF&–Æ—G“¢¢¢Ö–çF–â†–v‚6öçG&7B&WGvVVâ3cs$…6ÆFR“’&öG’6÷’æB7&—76&B7W&f6W2FòVç7W&RÆVv–&–Æ—G’VæFW"÷WFFö÷"Âf&–&ÆRF–Æ–v‡B6öæF—F–öç2à ¢22Æ–÷WBb76–æp ¥F†RÆ–÷WBÖöFVÂ–×ÆVÖVçG2&W7öç6—fRfÇV–Bw&–B7—7FVÒæ6†÷&VB'’â‚×ö–çB&6VÆ–æR&‡—F†ÒâF†R–çFW&f6R66ÆW2w&6VgVÆÇ’7&÷72f–Ww÷'BF–W'3  ¢Ò¢¤Öö&–ÆRf–Ww÷'G2ƒÃcC‚“¢¢¢6–ævÆRÖ6öÇVÖâÆ–÷WBv—F‚&VÖÖ&v–ç2æB&VÖwWGFW'2âF÷V6‚F&vWG2ÖVWB7G&–7BC‡ƒC‡‚&÷VæF–ær&÷‚â&–Ö'’7F–öâ7W&f6W2æ6†÷"FòF†Rf–Ww÷'B&÷GFöÒà¢Ò¢¥F&ÆWBò7Æ—Bf–Ww÷'G2ƒcC(	3#G‚“¢¢¢‚Ö6öÇVÖâÆ–÷WBv—F‚ãW&VÖÖ&v–ç2âFG2F6²Æ—7G2æBÆö6F–öâÖ6–FRÖ'’×6–FR÷"7F6¶VBv—F‚gVÆÂ×v–GF‚6V&6‚†VFW'2à¢Ò¢¤FW6·F÷f–Ww÷'G2ƒã#G‚“¢¢¢"Ö6öÇVÖâÆ–÷WB6VBBÖ†–×VÒv–GF‚öb#ƒ†6VçFW&VBÂWF–Æ—¦–ær'&VÖwWGFW'2æB7&VÖÖ&v–ç2FòVç7W&RFVç6RF6†&ö&B6Æ&—G’v—F†÷WBW†6W76—fRW–RG&fVÂà ¤–çFW&æÂ6&B6ö×öæVçG27FæF&F—6Röâ76RÖÖFf÷"7FæF&BÖWFFFw&÷W–æræB76RÖÆvf÷"6&B&÷VæF'’FF–ærà ¢22VÆWfF–öâbFWF€ ¥F†—27—7FVÒfö–G2vw&W76—fR4BÆ–W'2–âff÷"öb7&—7Ææ"Æ–W&–ærÂ&VÇ––æröâ7V'FÆRÖ&–VçBG&÷6†F÷w2—&VBv—F‚f–æRW&–ÖWFW"&÷&FW'2†‚6öÆ–B4S$S„c’à ¢222FWF‚†–W&&6‡£â¢¤fÆB&6R6çf3¢¢¢7W&f6RÆWfVÂ†4c„dd6’â†öÆG27G'V7GW&ÂÆ–÷WB6öçF–æW'2æB&6¶w&÷VæBw&÷W–ærÆæW2à£"â¢¤VÆWfFVB6&G2…&W7F–ær“¢¢¢W&Rv†—FR7W&f6W2†4dddddf’v—F‚†—&Æ–æR&÷&FW"†4S$S„c’æBâÖ&–VçBÂÆ÷rÖ6öçG&7B6†F÷r†‚7‚&v&ƒRÂ#2ÂC"ÂãR–’à£2â¢¤–çFW&7F—fRb†÷fW"fö7W3¢¢¢–çFW&7F—fRF6²ÖöGVÆW2Æ–gB7V'FÇ’W6–ær7&—7WF–Æ—G’VÆWfF–öâ†G‚g‚Ó‚&v&ƒRÂ#2ÂC"Âã‚’Â'‚G‚Ó'‚&v&ƒRÂ#2ÂC"ÂãB–’à£Bâ¢¤fÆöF–ær÷fW&Æ—2b7F–6·’6†VWG3¢¢¢&÷GFöÒæf–vF–öâ&'2ÂÖöFÂF–Æöw2ÂæBfW&–f–6F–öâ–ç7V7F÷'2W6RFVWÂF–fgW6VB6†F÷w2†‚W‚Ó7‚&v&ƒRÂ#2ÂC"Âã‚–’v—F‚6VÖ’Ö÷VR&6¶G&÷&'&–W'2†&v&ƒRÂ#2ÂC"ÂãB–’à ¢226†W0 ¥F†R6†R7—7FVÒ&ÆVæG2ÖöFW&â&ö6†&–Æ—G’v—F‚F—66—Æ–æVBWF–Æ—G’â  ¢Ò¢¤6&G2bFFÖöGVÆW3¢¢¢7FæF&F—¦VBB&÷VæFVBÖÆvƒ&VÒ’f÷"6ö×öæVçB6&G2æB&÷VæFVB×†ÆƒãW&VÒ’f÷"&–Ö'’fVGW&Rw&W'2ÂÖ÷fW&Æ—2ÂæBÖöFÂf–Ww2à¢Ò¢¤–çWBf–VÆG2b'WGFöç3¢¢¢7FæF&F—¦VBBãW&VÖFò&WF–â7&—7ÂFWVæF&ÆRff÷&Fæ6Rà¢Ò¢¥7FGW2&FvW2bfW&–f–6F–öâ–ÆÇ3¢¢¢gVÆÇ’&÷VæFVB–ÆÂ6†W2†“““—†’Fò–ÖÖVF–FVÇ’F—7F–æwV—6‚7FFR6†—2æBÖWFFw2g&öÒ&V7FæwVÆ"FF–çWG2æB7F–öâ6&G2à ¢226ö×öæVçG0 ¢222'WGFöç0¢Ò¢¥&–Ö'’7F–öã¢¢¢6öÆ–B6—f–2&ÇVR†3CDTC†’&6¶w&÷VæBÂv†—FRFW‡BÂãW&VÒ&÷&FW"&F—W2Â†V–v‡BC‡‚öâÖö&–ÆRòCG‚öâFW6·F÷âföçBvV–v‡Bcà¢Ò¢¥6V6öæF'’7F–öã¢¢¢v†—FR&6¶w&÷VæBv—F‚4S$S„c&÷&FW"æB3S#“4&FW‡Bâ†÷fW"G&ç6—F–öç2Fò4c„dd6&6¶w&÷VæBà¢Ò¢¥FW'F–'’ò7V&GVVC¢¢¢v†÷7B'WGFöâv—F‚G&ç7&VçB&6¶w&÷VæBÂ3CDTC†FW‡BÂæB¦W&ò&÷&FW'3²7F—fR7FFRF—7Æ—2âÖ&–VçB4TdcddfF–çBà ¢222&VF–æW727FGW2&FvW2…–ÆÇ2¢Ò¢¤vVöÖWG'“¢¢¢†V–v‡B#G‚Â–ÆÂ×&F—W2†“““—†’Â–çFW&æÂ†÷&—¦öçFÂFF–ærãsW&VÖà¢Ò¢¥fW&–f–VBg2â6öÖ×Væ—G’ÖöF–f–W'3¢¢¢ ¢Ò¤öff–6–Âv÷fW&æÖVçBò×Væ–6—Â7–æ3¢¢F—7Æ—26öÆ–B–6öâ‡6†–VÆB÷"6†V6²Ö6—&6ÆR’v—F‚W‡Æ–6—B6öÆ–BföçBvV–v‡Bà¢Ò¤6öÖ×Væ—G’&W÷'FVC¢¢fVGW&W2â÷WFÆ–æR–6öâæBâVæFVB6öæf–FVæ6R66÷&RFr†RærâÂ#ƒ‚R"’à¢Ò¢¤6öÆ÷'3¢¢¢7G&–7FÇ’ÖFò6VÖçF–2w&VVâÂ–VÆÆ÷rÂ&VBÂ÷"6ÆFRFö¶Vç2v—F‚ÖF6†–ær&÷&FW"F–çG2†‚6öÆ–Bµ7FGW26öÆ÷%Òò#V’à ¢2226†V6¶Æ—7Bb&VF–æW72F6²6&G0¢Ò6ö×÷6VBöbW&Rv†—FR6öçF–æW"†4dddddf’Â‚6öÆ–B4S$S„cÂ&÷VæFVBÖÆrvVöÖWG'’ÂæB76RÖÖF–çFW&æÂFF–ærà¢ÒÆVgBÖÆ–væVB7W7FöÒ6†V6¶&÷ƒ¢#ƒ#‚v—F‚G‚&÷&FW"&F—W2âVæ6†V6¶VB7FFRfVGW&W2'‚44$CTS÷WFÆ–æS²6†V6¶VB7FFRG&ç6—F–öç2–ÖÖVF–FVÇ’Fò3S“cc–f–ÆÂv—F‚7&—7v†—FR6†V6¶Ö&²fV7F÷"à¢Ò–æ6ÇVFW26V6öæF'’ÖWFFF&÷s¢F'VÆ"F–ÖW7F×†C£#"WFFVF’ÂFö7VÖVçFF–öâ&WV—&VB–6öâÂæBfW&–f–6F–öâ&FvRà ¢222GVÂÔf–VÆB6V&6‚6ö×öæVç@¢ÒVæ–f–VB6V&6‚6öçF–æW"F†B7Æ—G2VW'’–çWB–çFó ¢â¢¥F6²òvöÂ–çWC¢¢¢ÆVgBf–VÆBfVGW&–ærÖvæ–g––ærvÆ72–6öâ†RærâÂ%&VæWrG&—fW"w2Æ–6Vç6R"Â$6öç7VÆ"G&÷Ööfb"’à¢"â¢¤Æö6F–öâòæöFR–çWC¢¢¢&–v‡Bf–VÆB6W&FVB'’â–ç6WBfW'F–6Â4S$S„cF—f–FW"Æ–æRÂfVGW&–ær–çö–çB–6öâ†RærâÂ$F÷vçF÷vâ6W'f–6R6VçFW""’à¢Òfö7W27FFW2Ç’6öçF–çV÷W2fö7W2&–ær†3CDTC†B'‚v—F‚âöfg6WBöb'‚’&÷VæBF†RVæ–f–VB6öçF–æW"à ¢2226VvÖVçFVBF'0¢Ò6öçF–æW"7G–ÆVBv—F‚4ccTc–&6¶w&÷VæBÂãW&VÖ&F—W2ÂæBG‚–çFW&æÂFF–ærà¢Ò–æF—f–GVÂF"—FV×2W6RG‚föçBvV–v‡BS²F†R7F—fRF"G&ç6—F–öç2FòW&Rv†—FR6&B–ÆÂv—F‚‚7‚&v&ƒÃÃÃã‚–G&÷6†F÷ræB3cs$FW‡B6öÆ÷"à ¢222Öö&–ÆR&÷GFöÒæf–vF–öâ& ¢Òf—†VB&÷GFöÒ6†VWBv—F‚†V–v‡BcG‚Âæ6†÷&VBFòF†R6fR&VVFvRà¢Ò&6¶w&÷VæBW6W24dddddfv—F‚F÷W&–ÖWFW"&÷&FW"†‚6öÆ–B4S$S„c’æBF–fgW6VBWv&BVÆWfF–öâà¢Ò7FæF&Bf÷W"×6Æ÷B—FVÒF—7G&–'WF–öã¢F6·2ÂÆ—fRÖÂ&W÷'G2ÂæB&öf–ÆRâ7F—fR7FFRW6W23CDTC†FW‡BæBâ7F—fR–æF–6F÷"F÷BƒG‚’

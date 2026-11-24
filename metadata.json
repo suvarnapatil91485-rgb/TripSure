@@ -1,0 +1,8 @@
+{
+  "name": "Civic Readiness — Pre-Departure Verification & Errand Routing",
+  "description": "Authoritative civic facility verification, live counter readiness, prerequisite document checklists, and pre-departure errand routing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
