@@ -110,6 +110,9 @@ export function OverviewScreen({
       <section className="bg-[#FFFFFF] border border-[#E2E8F0] rounded-xl p-6 sm:p-8">
         <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
           <div className="space-y-3 max-w-2xl">
+            <p className="text-sm font-semibold text-[#1D4ED8]">
+              Welcome to TripSure – Your Smart Service Assistant
+            </p>
             <div className="flex flex-wrap items-center gap-2 text-xs text-[#434655]">
               <span>San Francisco Civic District</span>
               <span aria-hidden="true">·</span>
